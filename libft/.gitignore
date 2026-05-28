@@ -1,0 +1,12 @@
+.vscode/
+libftTester/
+libft-tester-tokyo/
+debug*
+test*
+*.DS_Store
+*.code-workspace
+*.out
+*.o
+*.a
+*.json
+*.dSYM
